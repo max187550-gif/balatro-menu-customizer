@@ -1,0 +1,13 @@
+{
+  "id": "menu_customizer",
+  "name": "Menu Customizer",
+  "author": ["Karal"],
+  "description": "Выбор музыки и цвета анимированного фона главного меню.",
+  "prefix": "mc",
+  "main_file": "main.lua",
+  "version": "2.3.0",
+  "badge_colour": "FE5F55",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": ["Steamodded (>=1.0.0~BETA-0301a)"],
+  "priority": 0
+}
